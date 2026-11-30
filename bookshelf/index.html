@@ -172,9 +172,10 @@ body.only-star .book:not(.is-star){display:none}
 .live h2{font-size:24px}
 .livedeal{align-self:flex-start;font-size:15px;font-weight:800;color:#1F2A37;background:var(--s1);border-radius:8px;padding:4px 12px;font-variant-numeric:tabular-nums}
 .live .cta{margin-top:6px}
-.livetop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.livetop{display:grid;grid-template-columns:minmax(0,max-content) 1fr;gap:14px;align-items:center}
+@media (max-width:560px){.livetop{grid-template-columns:minmax(0,1fr) auto}}
 .livetext{display:flex;flex-direction:column;gap:10px;min-width:0}
-.livepic{display:block;width:clamp(96px,28vw,180px);height:auto;border-radius:10px}
+.livepic{display:block;justify-self:center;width:clamp(96px,28vw,180px);height:auto;border-radius:10px}
 @media (max-width:460px){.live{padding:20px 16px}.live h2{font-size:22px}}
 /* 옥스퍼드 */
 .oxford{background:var(--sheet);border:2px solid var(--accent);border-radius:18px;padding:24px 20px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:72px}
