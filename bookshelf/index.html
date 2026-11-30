@@ -172,7 +172,9 @@ body.only-star .book:not(.is-star){display:none}
 .live h2{font-size:24px}
 .livedeal{align-self:flex-start;font-size:15px;font-weight:800;color:#1F2A37;background:var(--s1);border-radius:8px;padding:4px 12px;font-variant-numeric:tabular-nums}
 .live .cta{margin-top:6px}
-.livepic{margin-top:4px}
+.livetop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.livetext{display:flex;flex-direction:column;gap:10px;min-width:0}
+.livepic{display:block;width:clamp(96px,28vw,180px);height:auto;border-radius:10px}
 @media (max-width:460px){.live{padding:20px 16px}.live h2{font-size:22px}}
 /* 옥스퍼드 */
 .oxford{background:var(--sheet);border:2px solid var(--accent);border-radius:18px;padding:24px 20px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:72px}
@@ -294,12 +296,16 @@ body.editing .wrap{padding-bottom:120px}
   </section>
 
   <section class="live" id="live">
-    <span class="livepill"><i aria-hidden="true"></i>현재 공구 진행중</span>
-    <p class="live-kicker">5,6,7세, 초등부터 집공부 정착템</p>
-    <p class="live-sub">제품디자인 전공 로리안이 고르고 고른</p>
-    <h2>플레이블 ver2 리뉴얼 독서대</h2>
+    <div class="livetop">
+      <div class="livetext">
+      <span class="livepill"><i aria-hidden="true"></i>현재 공구 진행중</span>
+      <p class="live-kicker">5,6,7세, 초등부터 집공부 정착템</p>
+      <p class="live-sub">제품디자인 전공 로리안이 고르고 고른</p>
+      <h2>플레이블 ver2 리뉴얼 독서대</h2>
+      </div>
+      <img class="livepic" src="plable.jpg" alt="플레이블 ver2 리뉴얼 독서대에 책과 태블릿을 올린 모습" width="1022" height="838">
+    </div>
     <span class="livedeal">11/30 - 12/2 단 3일 최저가 공유</span>
-    <img class="oxpic livepic" src="plable.jpg" alt="플레이블 ver2 리뉴얼 독서대에 책과 태블릿을 올린 모습" width="1022" height="838" loading="lazy">
     <div class="cta">
       <a class="notify hot" href="https://www.sixshop.com/plable/product/9f692abd-a1a9-4d35-98c8-8dcbfd7c6309-48-51-53-70" target="_blank" rel="noopener">최저가 링크 바로가기 →</a>
       <a class="notify follow" href="https://www.instagram.com/p/DgWKnxgknjD/" target="_blank" rel="noopener">제품 자세히 보기</a>
