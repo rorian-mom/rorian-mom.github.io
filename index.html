@@ -37,19 +37,6 @@
   .cta-channel { background:var(--sage-deep); box-shadow:0 3px 12px rgba(85,107,69,0.25); }
   .cta-wide { display:flex; align-items:center; justify-content:center; gap:8px; width:100%; padding:15px; border-radius:14px; border:none; font-size:14.5px; font-family:var(--font-body); font-weight:700; cursor:pointer; transition:transform 0.12s; color:white; text-decoration:none; background:var(--sage-deep); box-shadow:0 4px 14px rgba(85,107,69,0.25); }
   .cta-wide:active { transform:scale(0.98); }
-  .rights-card { background:#FBF0E9; border:1px solid #EFD8C9; border-radius:16px;
-                 padding:18px 18px 19px; }
-  .rc-head { display:flex; align-items:center; gap:9px; margin-bottom:12px; }
-  .rc-flag { display:inline-flex; align-items:center; background:#B5452E; color:#FFFFFF;
-             font-size:11.5px; font-weight:800; letter-spacing:-0.2px;
-             padding:5px 10px 4px; border-radius:99px;
-             text-box:trim-both cap alphabetic; white-space:nowrap; }
-  .rc-title { font-size:14.5px; font-weight:800; color:#6B4634; letter-spacing:-0.3px;
-              line-height:1.5; }
-  .rc-sub { font-size:12.5px; color:#8A7568; line-height:1.75; letter-spacing:-0.2px;
-            word-break:keep-all; margin-bottom:10px; }
-  .rc-strong { font-size:13.5px; font-weight:700; color:#8C3D27; line-height:1.75;
-               letter-spacing:-0.3px; word-break:keep-all; }
   .divider { display:flex; align-items:center; gap:12px; padding:26px 24px 14px; }
   .divider::before,.divider::after { content:''; flex:1; height:1px; background:var(--line); }
   .divider span { font-family:var(--font-head); font-weight:700; font-size:16px; color:var(--sage-deep); }
@@ -109,7 +96,14 @@
   .caution-title { font-size:13.5px; font-weight:700; color:#6B6656; margin-bottom:8px; }
   .copyright { padding:0 16px; }
   .copyright-card { background:var(--cream-deep); border-radius:14px; padding:18px 20px; font-size:12px; color:#7A7565; line-height:1.8; }
-  .copyright-card .cr-title { font-weight:700; color:#6B6656; margin-bottom:8px; font-size:13px; }
+  .copyright-card .cr-title { font-weight:700; color:#6B6656; margin-bottom:8px; font-size:13px;
+                              display:flex; align-items:center; gap:7px; }
+  .copyright-card.is-important { background:#FBEFEA; border:1.5px solid #E2A592; }
+  .cr-badge { display:inline-flex; align-items:center; gap:3px; background:#C2543A; color:#fff;
+              font-size:11px; font-weight:800; letter-spacing:-0.2px; line-height:1;
+              padding:5px 8px 5px 7px; border-radius:99px; }
+  .cr-warn { display:block; margin-top:6px; font-weight:700; color:#9E3B25; font-size:12.5px;
+             line-height:1.75; word-break:keep-all; }
   footer { text-align:center; padding:24px 24px 10px; font-size:12px; color:#A8A293; line-height:1.8; }
   .footer-brand { font-family:var(--font-head); font-weight:700; font-size:15px; color:var(--sage); margin-bottom:8px; }
 
@@ -191,10 +185,10 @@
     <p class="tagline">불 안 쓰고 차리는 아이 아침, 10가지 조합으로 돌려쓰세요 🥣</p>
   </header>
   <div class="cta-section">
-    <div class="rights-card">
-      <div class="rc-head"><span class="rc-flag">⚠️ 중요</span><span class="rc-title">© 저작권 안내</span></div>
-      <p class="rc-sub">본 식단표는 '로리안'이 시간과 경험을 담아 직접 기획·제작한 콘텐츠입니다.</p>
-      <p class="rc-strong">아침원물식 콘텐츠 내용의 일부 또는 전체를 카피하시거나 자료를 무단 복제, 재배포, PDF 재가공 또는 상업적으로 이용하는 것을 금지합니다.</p>
+    <div class="copyright-card is-important">
+      <div class="cr-title"><span class="cr-badge">⚠️ 중요</span>© 저작권 안내</div>
+      본 식단표는 '로리안'이 시간과 경험을 담아 직접 기획·제작한 콘텐츠입니다.
+      <span class="cr-warn">아침원물식 콘텐츠 내용의 일부 또는 전체를 카피하시거나 자료를 무단 복제, 재배포, PDF 재가공 또는 상업적으로 이용하는 것을 금지합니다.</span>
     </div>
   </div>
   <div class="divider"><span>🥣 10가지 아침원물식 식단표</span></div>
@@ -237,10 +231,10 @@
     </div>
   </div>
   <div class="copyright">
-    <div class="copyright-card">
-      <div class="cr-title">© 저작권 안내</div>
-      본 식단표는 '로리안'이 직접 기획·제작한 콘텐츠입니다.<br>
-      내용의 일부 또는 전체를 무단 복제, 재배포, PDF 재가공 또는 상업적으로 이용하는 것을 금지합니다.
+    <div class="copyright-card is-important">
+      <div class="cr-title"><span class="cr-badge">⚠️ 중요</span>© 저작권 안내</div>
+      본 식단표는 '로리안'이 시간과 경험을 담아 직접 기획·제작한 콘텐츠입니다.
+      <span class="cr-warn">아침원물식 콘텐츠 내용의 일부 또는 전체를 카피하시거나 자료를 무단 복제, 재배포, PDF 재가공 또는 상업적으로 이용하는 것을 금지합니다.</span>
     </div>
   </div>
   <footer>
