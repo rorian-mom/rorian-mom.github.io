@@ -161,6 +161,27 @@ body.only-star .book:not(.is-star){display:none}
 .chip{font-size:14.5px;font-weight:700;background:var(--screen-chip);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
 .mdesc{font-size:14px;opacity:.8}
 
+/* 현재 공구 진행중 박스 */
+.live{background:var(--sheet);border:2px solid var(--hot);border-radius:18px;padding:22px 20px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:72px}
+.livepill{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;color:var(--hot-ink);background:var(--hot);border-radius:999px;padding:4px 12px}
+.livepill i{width:8px;height:8px;border-radius:50%;background:var(--hot-ink);animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.livepill i{animation:none}}
+.live-kicker{font-weight:800;font-size:16px}
+.live-sub{font-size:15px;color:var(--muted);margin-top:-6px}
+.live h2{font-size:24px}
+.livedeal{align-self:flex-start;font-size:15px;font-weight:800;color:#1F2A37;background:var(--s1);border-radius:8px;padding:4px 12px;font-variant-numeric:tabular-nums}
+.live .cta{margin-top:6px}
+.livetop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;grid-template-areas:"t p" "d p"}
+.livetext{grid-area:t;display:flex;flex-direction:column;gap:10px;min-width:0}
+.live .livedeal{grid-area:d;align-self:end;justify-self:start}
+.livepic{grid-area:p;position:relative;border-radius:12px;overflow:hidden;background:var(--line)}
+.livepic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+@media (max-width:460px){
+  .livetop{grid-template-columns:minmax(0,1fr) 108px;column-gap:12px;grid-template-areas:"t p" "d d"}
+  .livepic{align-self:start;aspect-ratio:1022/838;margin-top:2px}
+}
+@media (max-width:460px){.live{padding:20px 16px}.live h2{font-size:22px}}
 /* 옥스퍼드 */
 .oxford{background:var(--sheet);border:2px solid var(--accent);border-radius:18px;padding:24px 20px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:72px}
 .oxford h2{font-size:26px}
@@ -280,6 +301,22 @@ body.editing .wrap{padding-bottom:120px}
     </div>
   </section>
 
+  <section class="live" id="live">
+    <div class="livetop">
+      <div class="livetext">
+      <span class="livepill"><i aria-hidden="true"></i>현재 공구 진행중</span>
+      <p class="live-kicker">5,6,7세, 초등부터 집공부 정착템</p>
+      <p class="live-sub">제품디자인 전공 로리안이 고르고 고른</p>
+      <h2>플레이블 ver2 리뉴얼 독서대</h2>
+      </div>
+      <span class="livedeal">12/6까지 최저가 공유</span>
+      <div class="livepic"><img src="plable.jpg" alt="플레이블 ver2 리뉴얼 독서대에 책과 태블릿을 올린 모습" width="1022" height="838"></div>
+    </div>
+    <div class="cta">
+      <a class="notify hot" href="https://www.sixshop.com/plable/product/9f692abd-a1a9-4d35-98c8-8dcbfd7c6309-48-51-53-70" target="_blank" rel="noopener">최저가 링크 바로가기 →</a>
+      <a class="notify follow" href="https://www.instagram.com/p/DgWKnxgknjD/" target="_blank" rel="noopener">제품 자세히 보기</a>
+    </div>
+  </section>
 
   <section class="end">
     <p class="eyebrow">마치며</p>
