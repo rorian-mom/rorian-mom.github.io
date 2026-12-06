@@ -183,6 +183,10 @@ body.only-star .book:not(.is-star){display:none}
 }
 @media (max-width:460px){.live{padding:20px 16px}.live h2{font-size:22px}}
 /* 옥스퍼드 */
+.oxford .why{font-size:19px;margin-top:4px}
+.whychk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.whychk li{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-weight:800;font-size:15.5px;line-height:1.45;display:flex;align-items:center}
+@media (max-width:460px){.whychk{grid-template-columns:1fr}.whychk li{padding:11px 14px}}
 .perks{list-style:none;margin:0;padding:14px 16px;background:var(--s1-soft);border-radius:12px;display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:15.5px;line-height:1.5}
 .perks li{position:relative;padding-left:22px}
 .perks li::before{content:"✔";position:absolute;left:0;top:0;color:var(--hot);font-weight:800}
@@ -305,8 +309,14 @@ body.editing .wrap{padding-bottom:120px}
       <li>내년 가격 인상 전 할인가</li>
       <li class="only"><b>로리안 공구에서만!</b> 음원 서재 웹앱 페이지 제공 <span class="pnote2">(북온리 12종 포함 구매시)</span></li>
     </ul>
-    <p><b>전세계 7억 7,500만 부가 팔린, '라임의 교과서'</b></p>
-    <p>미국 아이들이 어릴 때부터 접하고, 부모가 되어 다시 아이에게 읽어주는 대표적인 아동문학 작가 중 한 명이에요.<br>닥터수스의 매력은 단연 영어 특유의 라임과 리듬감이에요. 소리 내어 읽는 재미가 살아 있는 책들이죠.<br>미국에서 여러 세대에 걸쳐 사랑받아 온 닥터수스 최저가로 만나요 💛</p>
+    <h3 class="why">💬왜 닥터수스인가요</h3>
+    <p>영어는 한국어랑 다르게 특유의 강세와 리듬이 있는 언어에요.<br>닥터수스는 라임과 운율, 반복되는 문장 패턴으로 그 리듬을 자연스럽게 익히게 해줘요.<br>글자를 배우기 전에 영어 소리 규칙에 자연스럽게 익숙해지는 것. 이것이 훗날 파닉스와 읽기의 밑거름이 되어요.</p>
+    <ul class="whychk">
+      <li>✔️ 입에 착 붙는 라임</li>
+      <li>✔️ 귀에 꽂히는 리듬과 운율</li>
+      <li>✔️ 반복되는 소리와 문장 패턴</li>
+      <li>✔️ 읽어주는 엄마도 재미있는 말놀이와 스토리</li>
+    </ul>
     <p>오픈 소식은 인스타 스토리와 피드에서도 알려드려요!</p>
     <div class="cta">
       <a class="notify hot" href="https://www.instagram.com/p/Dgmr9o_ygU7/" target="_blank" rel="noopener">🔔 예고 릴스 + 알림 신청</a>
