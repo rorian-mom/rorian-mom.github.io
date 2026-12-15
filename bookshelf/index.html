@@ -171,6 +171,12 @@ body.only-star .book:not(.is-star){display:none}
 .gpl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .gpl .livepill{font-size:12.5px;padding:3px 10px}
 /* 옥스퍼드 */
+.fit{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--sheet)}
+.fit-h,.fit-r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:12px;align-items:center;padding:12px 16px}
+.fit-h{background:var(--s1-soft);font-weight:800;font-size:14px}
+.fit-r{border-top:1px solid var(--line);font-size:15px}
+.fit-r b{font-weight:800}
+@media (max-width:460px){.fit-h,.fit-r{grid-template-columns:minmax(0,1fr) minmax(0,.85fr);padding:11px 12px;gap:10px}.fit-r{font-size:14.5px}}
 .oxford .why{font-size:19px;margin-top:4px}
 .whychk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .whychk li{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-weight:800;font-size:15.5px;line-height:1.45;display:flex;align-items:center}
@@ -295,14 +301,14 @@ body.editing .wrap{padding-bottom:120px}
       <li>최대 57% 최저가 할인</li>
       <li class="ev"><b>🎁 구매완료 이벤트</b> <span class="pnote2">(오픈 피드에서)</span><span class="evl">🤍 네이버 포인트 5,000원 (10명)</span><span class="evl">🤍 러닝리소스 120 수배열판 (3명)</span></li>
     </ul>
-    <h3 class="why">💬왜 닥터수스인가요</h3>
-    <p>영어는 한국어랑 다르게 특유의 강세와 리듬이 있는 언어에요.<br>닥터수스는 라임과 운율, 반복되는 문장 패턴으로 그 리듬을 자연스럽게 익히게 해줘요.<br>글자를 배우기 전에 영어 소리 규칙에 자연스럽게 익숙해지는 것. 이것이 훗날 파닉스와 읽기의 밑거름이 되어요.</p>
-    <ul class="whychk">
-      <li>✔️ 입에 착 붙는 라임</li>
-      <li>✔️ 귀에 꽂히는 리듬과 운율</li>
-      <li>✔️ 반복되는 소리와 문장 패턴</li>
-      <li>✔️ 읽어주는 엄마도 재미있는 말놀이와 스토리</li>
-    </ul>
+    <h3 class="why">지금 필요한 교구는?</h3>
+    <div class="fit" role="table" aria-label="아이 상황별 추천 교구">
+      <div class="fit-h" role="row"><span role="columnheader">현재 우리 아이</span><span role="columnheader">추천 교구</span></div>
+      <div class="fit-r" role="row"><span role="cell">아직 시계를 잘 못 읽어요</span><b role="cell">👉 노란 시계</b></div>
+      <div class="fit-r" role="row"><span role="cell">몇 시간이 지났는지 어려워해요</span><b role="cell">👉 파란 시계</b></div>
+      <div class="fit-r" role="row"><span role="cell">자음, 모음의 조합을 연습하고 있어요</span><b role="cell">👉 자모음 합성 포퍼</b></div>
+      <div class="fit-r" role="row"><span role="cell">받침 있는 글자 더듬더듬 읽어요</span><b role="cell">👉 한 글자 읽기 포퍼</b></div>
+    </div>
     <p>오픈 소식은 인스타 스토리와 피드에서도 알려드려요!</p>
     <div class="cta">
       <a class="notify hot" href="https://blog.naver.com/angee8293/224508046982" target="_blank" rel="noopener">최저가 링크 바로가기 →</a>
