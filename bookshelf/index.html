@@ -171,6 +171,11 @@ body.only-star .book:not(.is-star){display:none}
 .gpl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .gpl .livepill{font-size:12.5px;padding:3px 10px}
 /* 옥스퍼드 */
+.ksub{font-size:16px;font-weight:700;color:var(--muted);margin-top:-8px}
+.fit-r b[role=cell]{white-space:nowrap;text-align:right}
+.fit-h,.fit-r{grid-template-columns:minmax(0,1fr) auto!important}
+.fit-h span:last-child{text-align:right}
+.fit .pct{display:inline-block;font-size:12px;font-weight:800;color:#1F2A37;background:var(--s1);border-radius:999px;padding:0 7px;margin-left:4px;vertical-align:1px}
 .kintro{font-size:17px;line-height:1.6}
 .kintro b{font-weight:800}
 .kperiod{align-self:flex-start;font-size:15px;font-weight:700;color:#1F2A37;background:var(--s1);border-radius:8px;padding:5px 12px}
@@ -297,19 +302,31 @@ body.editing .wrap{padding-bottom:120px}
   <div id="stages"></div>
 
   <section class="oxford on" id="oxford">
-    <p class="eyebrow">로리안 PICK 교구</p>
+    <p class="eyebrow">로리안 PICK</p>
     <span class="livepill"><i aria-hidden="true"></i>현재 공구 진행중</span>
-    <h2>러닝리소스 시계 교구 &amp; 한글 교구</h2>
-    <img class="seusspic" src="kyogu.jpg" alt="러닝리소스 시계 교구와 한 글자 읽기 버블 포퍼" width="948" height="288">
+    <h2>스콜라스틱 래프어랏 파닉스</h2>
+    <p class="ksub">파닉스 다음 리딩, 얇은 책으로 넘어가는 법</p>
+    <img class="seusspic" src="lafs.jpg" alt="래프어랏 파닉스 단모음·장모음·이중자음 책과 AI 대화펜 포코로" width="1040" height="780">
     <ul class="perks">
-      <li>최대 57% 최저가 할인</li>
-      <li class="ev"><b>🎁 구매완료 이벤트</b> <span class="pnote2">(오픈 피드에서)</span><span class="evl">🤍 네이버 포인트 5,000원 (10명)</span><span class="evl">🤍 러닝리소스 120 수배열판 (3명)</span></li>
+      <li>풀세트 367,000원 <span class="pnote2">(정가 648,000원, 43%)</span></li>
+      <li>풀세트 100% 증정: 스콜라스틱 스페셜 스킨 + 포코로 발음평가 시트 <span class="pnote2">(공구 단독)</span></li>
+      <li>무료 배송 · 알림 받기 1,000원 추가 쿠폰</li>
+      <li class="ev"><b>🎁 구매 완료 이벤트</b><span class="evl">🤍 네이버포인트 1만원 (3명 추첨)</span></li>
     </ul>
-    <p class="kintro"><b>⭐️ 시계 개념은 눈에 보이게,</b><br><b>⭐️ 읽기 유창성을 위한 반복은 놀이처럼.</b></p>
-    <p><b>5, 6, 7세 예비 초등 추천</b><br>요즘 초등 입학 준비하면서 제가 정말 잘 활용하고 있는 교구 두 가지,<br>최대 57% 할인가(최저가)로 소개해 드려요. 🤍</p>
-    <p class="kperiod"><b>🗓️ 공구 기간</b> 12/15 오전 10시 ~ 12/17</p>
+    <p class="pnote">증정품은 공구 기간에만, 북리포트는 선착순 50명에서 끝나요.</p>
+    <h3 class="why">파닉스는 읽기로 완성돼요</h3>
+    <p>소리 규칙만 아는 것과, 규칙을 사용해서 읽을 줄 아는 것은 달라요.<br>이때 필요한 게 바로 배운 규칙 하나만 반복해서 나오는 얇고 만만한 책이에요.<br><b>하루에 2~3권씩만</b> 읽어도 읽기 독립으로 가는 징검다리가 돼요.</p>
+    <div class="fit" role="table" aria-label="로리안 최저 공구가">
+      <div class="fit-h" role="row"><span role="columnheader">구성</span><span role="columnheader">공구가</span></div>
+      <div class="fit-r" role="row"><span role="cell"><b>BEST</b> 읽기 독립 첫걸음 풀세트</span><b role="cell">367,000원 <span class="pct">43%</span></b></div>
+      <div class="fit-r" role="row"><span role="cell">추천 사이트워드 + 래프어랏 세트</span><b role="cell">199,000원 <span class="pct">37%</span></b></div>
+      <div class="fit-r" role="row"><span role="cell">사이트워드 스토리 단품</span><b role="cell">149,000원 <span class="pct">25%</span></b></div>
+      <div class="fit-r" role="row"><span role="cell">래프어랏 파닉스 단품</span><b role="cell">79,000원 <span class="pct">34%</span></b></div>
+      <div class="fit-r" role="row"><span role="cell">AI 대화펜 포코로 단품</span><b role="cell">198,000원 <span class="pct">40%</span></b></div>
+    </div>
+    <p class="kperiod"><b>🗓️ 공구 기간</b> 12/22(화) ~ 12/28(월)</p>
     <div class="cta">
-      <a class="notify hot" href="https://link.inpock.co.kr/gabefamily06" target="_blank" rel="noopener">최저가 링크 바로가기 →</a>
+      <a class="notify hot" href="https://blog.naver.com/angee8293/224525965966" target="_blank" rel="noopener">최저가 링크 바로가기 →</a>
       <a class="notify follow" href="https://www.instagram.com/rori.an/" target="_blank" rel="noopener">로리안 팔로우하고 정보 안 놓치고 받기</a>
     </div>
   </section>
@@ -392,7 +409,7 @@ var STAGES=[
   goal:['그동안 그림책에서 본 단어를 다시 발견하고, 스스로 읽어 보는 경험 늘리기'],
   note:'🔁 2단계에서 보던 책들도 이 시기까지 재밌게 이어서 봐요.',
   books:[
-   {s:1,live:1,gp:'12/22 ~ 12/28 공동구매',nt:NOTIFY,h:'파닉스 했는데, 책을 못 읽는다면?',t:'래프어랏 파닉스 · 사이트워드',d:'읽기의 정확성을 도와줄 치트키예요. 파닉스 한 번 했는데 다시 파닉스로 돌아간다? Nope! 규칙을 다시 외우는 게 아니라, 배운 규칙이 들어간 짧고 웃긴 이야기를 직접 읽어 보는 게 필요해요. 단모음, 장모음, 이중자음처럼 규칙별로 묶인 책이라 아이가 아는 소리로 끝까지 읽어 내는 경험을 쌓고, 사이트워드까지 함께 잡아요. 내용이 재밌어서 연습이 아니라 이야기책처럼 읽혀요.'},
+   {s:1,live:1,gp:'12/22 ~ 12/28 공동구매',nt:'https://blog.naver.com/angee8293/224525965966',ntl:'공구 바로가기 →',h:'파닉스 했는데, 책을 못 읽는다면?',t:'래프어랏 파닉스 · 사이트워드',d:'읽기의 정확성을 도와줄 치트키예요. 파닉스 한 번 했는데 다시 파닉스로 돌아간다? Nope! 규칙을 다시 외우는 게 아니라, 배운 규칙이 들어간 짧고 웃긴 이야기를 직접 읽어 보는 게 필요해요. 단모음, 장모음, 이중자음처럼 규칙별로 묶인 책이라 아이가 아는 소리로 끝까지 읽어 내는 경험을 쌓고, 사이트워드까지 함께 잡아요. 내용이 재밌어서 연습이 아니라 이야기책처럼 읽혀요.'},
    {s:1,h:'좋아하는 캐릭터 그대로 지식책·모험물까지',t:'ORT · ORT 넌픽션 · ORT 에일리언',d:'키퍼네 가족 이야기에 정들면 1~9단계 순삭이에요. 좋아하는 캐릭터가 매번 새로운 소동을 벌이니 아이가 먼저 다음 권을 찾고, 그 캐릭터 그대로 지식책·모험물까지 넓혀갈 수 있어요. (에일리언은 별개 캐릭터) 이 시기엔 음원 틀고 그림 보며 듣는 것만으로 충분해요. (돌아오는 이유: 캐릭터)'},
    {h:'파닉스 규칙을 이야기 속에서 저절로 익혀요',t:'나우 아임 리딩',tag:'절판',d:'파닉스 규칙별로 한 권씩, 그 규칙의 단어들만 모아 이야기를 만든 세트예요. -at 규칙 책엔 cat, hat, bat이 쏟아지는 식이라, 파닉스의 암묵적인 규칙을 학습하는 게 아니라 이야기 속에서 계속 마주치다 보니 머릿속에 저절로 들어가게 되는거죠.'},
    {h:'엄마 한 쪽, 아이 한 쪽 번갈아 읽는 기초 리딩북',t:'어스본 베리 퍼스트 리딩',d:'파닉스 단계에 맞춰 1권부터 15권까지 설계된 기초 리딩북 시리즈에요. 이제 막 읽기를 시작하려고 하는데 어떻게 해야할 지 모르겠을 때 도움이 되는 책이고, 독특하게 왼쪽은 부모님이 읽어주는 페이지, 오른쪽은 아이가 읽는 페이지로 구분되어 있는게 특징이에요. "엄마가 한 쪽, 네가 한 쪽" 번갈아 읽기로 부담을 나눌 수 있어요.'},
